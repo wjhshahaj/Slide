@@ -15,8 +15,11 @@
 - **Repo GitHub:** `https://github.com/wjhshahaj/Slide`
 - **Thư mục chứa ảnh & video:** `https://github.com/wjhshahaj/Slide/tree/main/anh`
 - **Thư mục chứa nội dung:** `https://github.com/wjhshahaj/Slide/tree/main/noidung`
-- **Chủ đề & mô tả thuyết trình:** `[MIÊU_TẢ_CHỦ_ĐỀ_CỦA_BẠN_TẠI_ĐÂY]`
-- **Tên file PDF đầu ra:** `[TÊN_FILE.pdf]`
+- **Chủ đề & mô tả thuyết trình:** `[Đề 
+-Văn bản lũ chúng tôi 
+-Cuộc kháng chiến chống Pháp của nhân dân đồng nai
+-Những đứa trẻ trường tiểu học tân uyên]`
+- **Tên file PDF đầu ra:** `[Thuyettrinhthu5.pdf]`
 - **Danh sách thành viên nhóm:**
   - **Nội dung & Hình ảnh:** Chức, Duy, Tươi, Hân, Nguyên
   - **Thiết kế Slide:** Đạt
