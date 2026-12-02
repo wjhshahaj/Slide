@@ -10,7 +10,7 @@
 
 # DỮ LIỆU ĐẦU VÀO
 - **Repo GitHub:** [DÁN_URL_HOẶC_TÊN_REPO_GITHUB]
-- **Thư mục chứa ảnh & video trong repo:** [NHẬP_ĐƯỜNG_DẪN_THƯ_MỤC_ẢNH]
+- **Thư mục chứa ảnh & video trong repo:** [https://github.com/wjhshahaj/Slide/tree/main/anh]
 - **Chủ đề & mô tả thuyết trình:** [MIÊU_TẢ_CHỦ_ĐỀ_CỦA_BẠN_TẠI_ĐÂY]
 - **Tên file PDF đầu ra:** [TÊN_FILE.pdf]
 
