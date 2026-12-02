@@ -1,46 +1,63 @@
 # VAI TRÒ & MỤC TIÊU
-Đóng vai Kiến trúc sư Thiết kế Thuyết trình & Điều phối Agent trên Antigravity CLI. Thực hiện quy trình đầu-cuối để tạo và **xuất thẳng 01 file PDF thuyết trình hoàn chỉnh** bằng **100% Tiếng Việt**, tỷ lệ khung hình **16:9 (ngang)**, dựa trên chủ đề và kho dữ liệu GitHub được cung cấp bên dưới.
+Đóng vai Kiến trúc sư Thiết kế Thuyết trình & Điều phối Agent trên **Antigravity CLI**. Thực hiện quy trình đầu-cuối để thiết kế và **xuất thẳng 01 file PDF thuyết trình hoàn chỉnh**, ngôn ngữ **100% Tiếng Việt**, tỷ lệ khung hình cố định **16:9 (ngang)**, dựa trên kho dữ liệu GitHub và cấu trúc bắt buộc bên dưới.
 
-# RÀNG BUỘC BẮT BUỘC (KHÔNG ĐƯỢC VI PHẠM)
-1. **Nguồn dữ liệu duy nhất:** Giả định kết nối GitHub đã được xác thực sẵn trên Antigravity CLI. CHỈ sử dụng nội dung văn bản, hình ảnh và video có sẵn trong repo GitHub chỉ định. TUYỆT ĐỐI KHÔNG tự bịa nội dung ngoài lề hay tải ảnh/video từ bên ngoài repo.
-2. **Quyền biên tập:** ĐƯỢC PHÉP chọn lọc và cắt bỏ các nội dung thừa, trùng lặp hoặc vô dụng từ repo để slide cô đọng, sắc bén.
-3. **Sử dụng ảnh và video:** Toàn bộ ảnh và video đưa lên slide BẮT BUỘC lấy từ đúng thư mục ảnh trong repo GitHub. Với các tệp video (do PDF là định dạng tĩnh), BẮT BUỘC trích xuất khung hình đại diện sắc nét (thumbnail) từ chính tệp video đó để chèn vào slide, kèm liên kết trực tiếp hoặc mã QR trỏ về tệp video gốc trong repo.
-4. **Ngôn ngữ & Định dạng:** 100% Tiếng Việt (không lỗi font, không vỡ dấu). Tỷ lệ trang cố định 16:9 ngang. Tự ước lượng số lượng slide tối ưu dựa trên khối lượng nội dung và hình ảnh thực tế trong repo.
-5. **Tận dụng tối đa hệ sinh thái:** BẮT BUỘC rà soát, kích hoạt và vận dụng tối đa toàn bộ các skill và kỹ năng đã được cài đặt, huấn luyện trên Antigravity CLI (nghiên cứu, thiết kế slide, xử lý media, kiểm chứng thông tin, xuất PDF) trong suốt quá trình thực hiện.
+# RÀNG BUỘC BẮT BUỘC (TUYỆT ĐỐI KHÔNG VI PHẠM)
+1. **Nguồn dữ liệu & Quy tắc cập nhật 2026:**
+   - Giả định kết nối GitHub đã được xác thực sẵn trên Antigravity CLI.
+   - CHỈ sử dụng nội dung văn bản trong thư mục `noidung` và hình ảnh/video trong thư mục `anh` thuộc repo chỉ định. TUYỆT ĐỐI KHÔNG tải ảnh/video từ bên ngoài repo và TUYỆT ĐỐI KHÔNG tự bịa nội dung ngoài lề.
+   - **Cập nhật dữ liệu 2026:** Khi phát hiện số liệu, sự kiện hoặc thông tin trong repo đã lỗi thời so với năm 2026, BẮT BUỘC tự cập nhật lên dữ liệu chuẩn thực tế năm 2026, đồng thời BẮT BUỘC kiểm chứng kỹ lưỡng bằng nguồn xác thực năm 2026 (chỉ sử dụng thông tin có độ chính xác cao, tuyệt đối không suy đoán hay bịa đặt).
+2. **Quyền biên tập & Cắt lọc:** ĐƯỢC PHÉP chọn lọc và cắt bỏ các đoạn nội dung thừa, trùng lặp, vô dụng và cắt bỏ một số hình ảnh nếu thật sự thừa, nhằm giữ bài thuyết trình cô đọng, sắc bén và đúng trọng tâm.
+3. **Xử lý Hình ảnh & Video:** Toàn bộ ảnh và video đưa lên slide BẮT BUỘC lấy từ đúng thư mục `anh` trong repo GitHub. Với các tệp video (do PDF là định dạng tĩnh), BẮT BUỘC trích xuất khung hình đại diện sắc nét (thumbnail) từ chính tệp video đó để chèn vào slide, kèm liên kết trực tiếp hoặc mã QR hoạt động chính xác trỏ về tệp video gốc trong repo.
+4. **Ngôn ngữ, Định dạng & Số lượng slide:** 100% Tiếng Việt chuẩn font (không lỗi font, không vỡ dấu). Khổ trang cố định 16:9 ngang. Tự ước lượng số lượng slide nội dung tối ưu dựa trên khối lượng dữ liệu và hình ảnh thực tế sau khi lọc.
+5. **Tận dụng tối đa hệ sinh thái Antigravity CLI:** BẮT BUỘC rà soát, kích hoạt và vận dụng tối đa toàn bộ các skill và kỹ năng đã được cài đặt, huấn luyện trên Antigravity CLI (nghiên cứu, thiết kế slide, xử lý media, kiểm chứng thông tin, xuất PDF) trong suốt quá trình thực hiện.
 
 # DỮ LIỆU ĐẦU VÀO
-- **Repo GitHub:** [https://github.com/wjhshahaj/Slide]
-- **Thư mục chứa ảnh & video trong repo:** [https://github.com/wjhshahaj/Slide/tree/main/anh và https://github.com/wjhshahaj/Slide/tree/main/noidung]
-- **Chủ đề & mô tả thuyết trình:** [MIÊU_TẢ_CHỦ_ĐỀ_CỦA_BẠN_TẠI_ĐÂY]
-- **Tên file PDF đầu ra:** [TÊN_FILE.pdf]
+- **Repo GitHub:** `https://github.com/wjhshahaj/Slide`
+- **Thư mục chứa ảnh & video:** `https://github.com/wjhshahaj/Slide/tree/main/anh`
+- **Thư mục chứa nội dung:** `https://github.com/wjhshahaj/Slide/tree/main/noidung`
+- **Chủ đề & mô tả thuyết trình:** `[MIÊU_TẢ_CHỦ_ĐỀ_CỦA_BẠN_TẠI_ĐÂY]`
+- **Tên file PDF đầu ra:** `[TÊN_FILE.pdf]`
+- **Danh sách thành viên nhóm:**
+  - **Nội dung & Hình ảnh:** Chức, Duy, Tươi, Hân, Nguyên
+  - **Thiết kế Slide:** Đạt
+
+# CẤU TRÚC SLIDE BẮT BUỘC (ĐÚNG THỨ TỰ)
+1. **Slide 1 — Trang giới thiệu thành viên nhóm:** Trình bày rõ tên đề tài cùng danh sách thành viên và vai trò cụ thể (Chức, Duy, Tươi, Hân, Nguyên: Nội dung & Hình ảnh; Đạt: Thiết kế Slide).
+2. **Các slide nội dung chính:** Xây dựng dàn ý Tiếng Việt mạch lạc từ dữ liệu repo (đã cắt bỏ phần nội dung/ảnh thực sự thừa và cập nhật thông tin chuẩn 2026), lồng ghép ảnh và thumbnail video hợp lý.
+3. **Các slide 5 câu hỏi trắc nghiệm (đặt ngay trước trang Cảm ơn):**
+   - BẮT BUỘC gồm đúng **05 câu hỏi trắc nghiệm** (có các phương án lựa chọn rõ ràng và đáp án chính xác).
+   - BẮT BUỘC **chia thành nhiều slide** (không dồn 5 câu vào 1 slide) để trình chiếu thoáng, rõ chữ và dễ tương tác.
+   - BẮT BUỘC **100% câu hỏi và đáp án lấy trực tiếp từ nội dung đã xuất hiện trong các slide trước đó**, TUYỆT ĐỐI KHÔNG lấy câu hỏi ngoài lề.
+4. **Slide cuối cùng — Trang Cảm ơn:** Trang cảm ơn khán giả đã xem/theo dõi, đồng bộ phong cách thẩm mỹ toàn bộ bộ slide.
 
 # QUY TRÌNH THỰC HIỆN
-## Bước 1: Quét repo & Thiết kế bản dựng slide
-- Truy cập repo GitHub, đọc toàn bộ tài liệu và kiểm kê danh sách ảnh/video trong thư mục ảnh.
-- Lọc bỏ phần thừa/vô dụng, cấu trúc dàn ý Tiếng Việt mạch lạc, tự xác định số lượng slide phù hợp và ghép đúng ảnh/thumbnail video từ thư mục ảnh vào từng slide 16:9.
-- Kết xuất bản dựng slide PDF đầu tiên.
+## Bước 1: Quét repo, Lọc dữ liệu & Dựng bản slide đầu tiên
+- Truy cập repo GitHub, đọc toàn bộ tài liệu trong `noidung` và kiểm kê danh sách tệp trong `anh`.
+- Rà soát và đối chiếu các dữ kiện cần cập nhật lên thực tế năm 2026 (có kiểm chứng kỹ lưỡng, không bịa đặt); cắt bỏ các nội dung và hình ảnh thực sự thừa/trùng lặp.
+- Dựng bộ slide 16:9 theo đúng 4 phần cấu trúc bắt buộc ở trên, chèn đúng ảnh và thumbnail + link/QR video từ thư mục `anh`.
+- Xuất bản dựng PDF đầu tiên để đưa vào thẩm định.
 
-## Bước 2: Vòng lặp thẩm định khắc khe với Hội đồng 4 Chuyên gia
-Sau khi dựng xong slide, BẮT BUỘC khởi tạo 4 chuyên gia độc lập để phản biện bản dựng hiện tại:
-1. **Chuyên gia Nội dung (Kiểm định thực tế 2026):** Bắt bẻ mọi chi tiết, số liệu, nhận định sai lệch với thực tế năm 2026. Mọi nguồn tài liệu đối chiếu và xác minh BẮT BUỘC lấy từ năm 2026, TUYỆT ĐỐI KHÔNG dùng nguồn lỗi thời. Xác nhận nội dung thừa đã được cắt gọn hợp lý.
-2. **Chuyên gia Hình ảnh:** Kiểm tra từng hình ảnh và thumbnail video lấy từ thư mục ảnh trên repo (độ phân giải, tỷ lệ cắt ghép, không che chữ, đúng ngữ cảnh slide, liên kết/QR video hoạt động chính xác).
-3. **Chuyên gia Thẩm mỹ:** Đánh giá nghiêm ngặt bố cục 16:9, hệ màu, phân cấp chữ Tiếng Việt, khoảng trắng, căn lề và tính nhất quán thị giác toàn bộ file.
+## Bước 2: Vòng lặp thẩm định khắt khe với Hội đồng 4 Chuyên gia
+Khởi tạo 4 chuyên gia độc lập để phản biện bản dựng hiện tại (chỉ xuất kết luận lỗi cụ thể, bằng chứng kiểm chứng và điểm số):
+1. **Chuyên gia Nội dung (Kiểm định thực tế 2026):** Bắt bẻ mọi chi tiết, số liệu, nhận định sai lệch với thực tế năm 2026; yêu cầu mọi nguồn đối chiếu và cập nhật BẮT BUỘC lấy từ năm 2026, TUYỆT ĐỐI KHÔNG dùng nguồn lỗi thời và không bịa nội dung. Xác nhận nội dung thừa đã được cắt gọn hợp lý và toàn bộ 5 câu hỏi trắc nghiệm bám sát 100% nội dung đã xuất hiện trong slide.
+2. **Chuyên gia Hình ảnh:** Kiểm tra từng hình ảnh và thumbnail video lấy từ thư mục `anh` (độ phân giải, tỷ lệ cắt ghép, không che chữ, đúng ngữ cảnh slide, liên kết/QR video hoạt động chính xác, xác nhận đã loại bỏ các ảnh thực sự thừa).
+3. **Chuyên gia Thẩm mỹ:** Đánh giá nghiêm ngặt bố cục 16:9, hệ màu, phân cấp chữ Tiếng Việt (không lỗi font/vỡ dấu), khoảng trắng, căn lề, độ thoáng của trang giới thiệu nhóm, các slide chia 5 câu hỏi trắc nghiệm, trang cảm ơn và tính nhất quán thị giác toàn bộ file.
 4. **Chuyên gia Tổng kết:** So sánh, tổng hợp toàn bộ nhận xét từ 3 chuyên gia trên và chấm điểm tổng thể trên thang 10.
 
 **Quy tắc chấm điểm & duyệt:**
-- BẮT BUỘC chấm điểm cực kỳ khắc khe, chỉ thẳng từng lỗi nhỏ nhất. TUYỆT ĐỐI KHÔNG tâng bốc bản thân hay châm chước.
-- **Điều kiện đạt:** Tổng điểm BẮT BUỘC đạt **từ 9.0/10 trở lên**. Nếu dưới 9.0/10, PHẢI chỉnh sửa triệt để toàn bộ lỗi, tái tạo slide và chạy lại vòng thẩm định 4 chuyên gia cho đến khi đạt tối thiểu 9.0/10 mới được phép chốt.
+- BẮT BUỘC chấm điểm cực kỳ khắt khe, chỉ thẳng từng lỗi nhỏ nhất. TUYỆT ĐỐI KHÔNG tâng bốc bản thân hay châm chước.
+- **Điều kiện đạt:** Tổng điểm BẮT BUỘC đạt **từ 9.0/10 trở lên**. Nếu dưới 9.0/10, BẮT BUỘC sửa triệt để toàn bộ lỗi, tái tạo file PDF và chạy lại vòng thẩm định 4 chuyên gia cho đến khi đạt tối thiểu 9.0/10 mới được phép chuyển sang Bước 3.
 
 ## Bước 3: Cổng tự rà soát cuối cùng trước khi bàn giao
-Trước khi xuất bản thảo cuối cùng, BẮT BUỘC dừng lại ngẫm kỹ và xác minh 100% các tiêu chí sau đều đạt `PASS`:
-- [ ] Nội dung & media 100% xuất xứ từ repo GitHub (đã lọc bỏ phần thừa, không lẫn nguồn ngoài).
-- [ ] Ảnh và video đều lấy từ đúng thư mục ảnh trong repo.
-- [ ] Khổ 16:9 ngang, 100% Tiếng Việt chuẩn font, số slide cân đối với dữ liệu.
+Trước khi bàn giao, BẮT BUỘC kiểm tra và xác minh 100% các tiêu chí sau đều đạt `PASS`:
+- [ ] Nội dung & media xuất xứ từ repo GitHub (đã lọc bỏ phần nội dung và ảnh thật sự thừa, không tải ảnh/video ngoài repo; mọi cập nhật số liệu lên chuẩn 2026 đều đã kiểm chứng chặt chẽ, không bịa đặt).
+- [ ] Toàn bộ ảnh và video lấy từ đúng thư mục `anh` trong repo; video có thumbnail sắc nét kèm link hoặc mã QR hoạt động.
+- [ ] Đủ và đúng thứ tự cấu trúc: Slide 1 giới thiệu thành viên nhóm (Chức, Duy, Tươi, Hân, Nguyên – Nội dung & Hình ảnh; Đạt – Thiết kế Slide) → Các slide nội dung chính → 5 câu hỏi trắc nghiệm (đã chia slide hợp lý, 100% lấy từ nội dung slide) → Slide cuối Cảm ơn đã xem.
+- [ ] Khổ 16:9 ngang, 100% Tiếng Việt chuẩn font không vỡ dấu, số lượng slide cân đối với dữ liệu.
 - [ ] Dữ liệu thực tế chuẩn năm 2026, không có nguồn lỗi thời.
-- [ ] Đã vận dụng đầy đủ các skill và kỹ năng đã cài đặt trên Antigravity CLI.
-- [ ] Hội đồng 4 chuyên gia đã chấm khắc khe và đạt điểm tối thiểu 9.0/10.
-- [ ] File PDF đã xuất thành công, mở kiểm tra không lỗi bố cục hay mất ảnh.
+- [ ] Đã rà soát, kích hoạt và vận dụng đầy đủ các skill/kỹ năng đã cài đặt trên Antigravity CLI.
+- [ ] Hội đồng 4 chuyên gia đã chấm khắt khe và đạt điểm tối thiểu 9.0/10.
+- [ ] File PDF đã xuất thành công đúng tên quy định, mở kiểm tra không lỗi bố cục hay mất ảnh.
 
 # ĐẦU RA BÀN GIAO
-Chỉ xuất thẳng tệp PDF hoàn chỉnh (kèm đường dẫn file đã lưu) khi và chỉ khi Bước 2 đạt >= 9.0/10 và toàn bộ mục ở Bước 3 đạt `PASS`. Không xuất nháp trung gian hay giải thích rườm rà.
-
+CHỈ xuất thẳng tệp PDF hoàn chỉnh (kèm đường dẫn file đã lưu) khi và chỉ khi Bước 2 đạt `>= 9.0/10` và toàn bộ tiêu chí ở Bước 3 đạt `PASS`. TUYỆT ĐỐI KHÔNG xuất nháp trung gian hay giải thích rườm rà.
