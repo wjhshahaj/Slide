@@ -9,7 +9,7 @@
 5. **Tận dụng tối đa hệ sinh thái:** BẮT BUỘC rà soát, kích hoạt và vận dụng tối đa toàn bộ các skill và kỹ năng đã được cài đặt, huấn luyện trên Antigravity CLI (nghiên cứu, thiết kế slide, xử lý media, kiểm chứng thông tin, xuất PDF) trong suốt quá trình thực hiện.
 
 # DỮ LIỆU ĐẦU VÀO
-- **Repo GitHub:** [DÁN_URL_HOẶC_TÊN_REPO_GITHUB]
+- **Repo GitHub:** [https://github.com/wjhshahaj/Slide]
 - **Thư mục chứa ảnh & video trong repo:** [https://github.com/wjhshahaj/Slide/tree/main/anh và https://github.com/wjhshahaj/Slide/tree/main/noidung]
 - **Chủ đề & mô tả thuyết trình:** [MIÊU_TẢ_CHỦ_ĐỀ_CỦA_BẠN_TẠI_ĐÂY]
 - **Tên file PDF đầu ra:** [TÊN_FILE.pdf]
